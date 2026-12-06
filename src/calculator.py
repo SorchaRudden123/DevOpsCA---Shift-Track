@@ -9,31 +9,60 @@ from datetime import datetime, timedelta
 
 
 def calculate_hours(start_time, finish_time):
-    """Calculate the duration of a working shift."""
-
+    """Calculate total shift duration."""
     start = datetime.strptime(start_time, "%H:%M")
     finish = datetime.strptime(finish_time, "%H:%M")
 
-    # Handle overnight shifts
     if finish < start:
         finish += timedelta(days=1)
 
-    duration = finish - start
+    return (finish - start).total_seconds() / 3600
 
-    return duration.total_seconds() / 3600
+
+def deduct_break(hours, break_minutes):
+    """Deduct unpaid breaks from working hours."""
+    return hours - (break_minutes / 60)
+
+
+def calculate_pay(hours, hourly_rate):
+    """Calculate earnings for a shift."""
+    return hours * hourly_rate
 
 
 def main():
     print("Welcome to ShiftTrack")
     print("Work Hours and Pay Calculator")
 
-    start = input("Enter shift start time (HH:MM): ")
-    finish = input("Enter shift finish time (HH:MM): ")
+    hourly_rate = float(input("Enter hourly rate: EUR "))
+    shifts = int(input("Enter number of shifts: "))
 
-    hours = calculate_hours(start, finish)
+    total_hours = 0
+    total_pay = 0
 
-    print(f"Total working hours: {hours:.2f}")
+    for day in range(shifts):
+        print(f"\nShift {day + 1}")
+
+        start = input("Enter start time (HH:MM): ")
+        finish = input("Enter finish time (HH:MM): ")
+        break_minutes = float(input("Unpaid break (minutes): "))
+
+        hours = calculate_hours(start, finish)
+        paid_hours = deduct_break(hours, break_minutes)
+        daily_pay = calculate_pay(paid_hours, hourly_rate)
+
+        total_hours += paid_hours
+        total_pay += daily_pay
+
+        print(f"Paid hours: {paid_hours:.2f}")
+        print(f"Daily earnings: EUR {daily_pay:.2f}")
+
+    print("\n--- Weekly Earnings Summary ---")
+    print(f"Total shifts: {shifts}")
+    print(f"Total paid hours: {total_hours:.2f}")
+    print(f"Total gross earnings: EUR {total_pay:.2f}")
 
 
 if __name__ == "__main__":
+    main()
+
     main()
