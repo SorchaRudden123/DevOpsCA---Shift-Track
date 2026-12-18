@@ -40,6 +40,7 @@ def calculate_pay(hours, hourly_rate):
 
 
 def main():
+    """Run the interactive ShiftTrack pay calculator."""
     print("Welcome to ShiftTrack")
     print("Work Hours and Pay Calculator")
 
@@ -97,4 +98,3 @@ def main():
 
 if __name__ == "__main__":
     main()
-
