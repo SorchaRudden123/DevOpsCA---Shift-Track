@@ -22,6 +22,7 @@ This project aims to develop a simple and reliable pay calculator.
 -GitHub.
 -Pytest.
 -GitHub Actions.
+-Bandit, pip-audit and CodeQL (automated security scanning).
 
 ## DevOps Practices
 -Version control.
@@ -30,6 +31,7 @@ This project aims to develop a simple and reliable pay calculator.
 -Project management.
 -Automated testing.
 -Continuous integration.
+-Automated security scanning.
 
 ## Status
 - Currently in development.
