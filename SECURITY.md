@@ -34,7 +34,8 @@ The following security measures will be implemented:
 - Prevention of invalid break durations.
 - Safe handling of user information.
 - Automated testing using Pytest.
-- Dependency monitoring.
+- Dependency monitoring using Dependabot and pip-audit.
+- Static security analysis using Bandit and CodeQL (GitHub Actions).
 - Regular review of security issues.
 
 ## Data Privacy
