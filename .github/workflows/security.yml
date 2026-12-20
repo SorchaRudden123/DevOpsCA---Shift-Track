@@ -28,3 +28,16 @@ jobs:
       - name: Scan source code for security issues
         run: bandit -r src
 
+  dependency-audit:
+    name: Dependency vulnerabilities (pip-audit)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.14'
+      - name: Install pip-audit
+        run: python -m pip install pip-audit
+      - name: Audit requirements.txt
+        run: pip-audit -r requirements.txt
+
