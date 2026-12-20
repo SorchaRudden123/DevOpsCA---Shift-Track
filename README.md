@@ -34,7 +34,14 @@ This project aims to develop a simple and reliable pay calculator.
 -Automated security scanning.
 
 ## Status
-- Currently in development.
+- Version 1.0 completed.
+- Automated testing implemented.
+- Continuous integration implemented.
+- Automated security scanning implemented.
+
+## Project Documentation
+- [Project Review](docs/REVIEW.md)
+- [Project Retrospective](docs/RETROSPECTIVE.md)
 
 ## Licence
 -This project is licensed under the Apache License 2.0
