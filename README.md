@@ -1,13 +1,13 @@
 # DevOpsCA---Shift-Track
 
 ## Project Overview
-A Python-Based application that can calculate an employees working hours, unpaid bnreaks and weekly earnings whilst demonstrating DevOps practices, automated testing and continuous integration.
+A Python-Based application that can calculate an employees working hours, unpaid breaks and weekly earnings whilst demonstrating DevOps practices, automated testing and continuous integration.
 
 ## Project Aim
 This project aims to develop a simple and reliable pay calculator.
 
 ## Planned Features
--Enter shit start and end times.
+-Enter shift start and end times.
 -Calculate total working hours.
 -Deduct unpaid breaks.
 -Calculate daily earnings.
@@ -34,5 +34,5 @@ This project aims to develop a simple and reliable pay calculator.
 ## Status
 - Currently in development.
 
-## Lisence
+## Licence
 -This project is licensed under the Apache License 2.0
